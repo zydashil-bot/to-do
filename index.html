@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lively To-Do List</title>
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Splash Screen -->
+<div id="splash-screen">
+  <h1 class="splash-title">BlueTasker</h1>
+</div>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="logo-animation"></div>
+    <span class="loading-text">Lively To-Do</span>
+  </div>
+  
+  
+  
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <span class="nav-item active">Home</span>
+      <span class="nav-item">Today</span>
+      <span class="nav-item">Upcoming</span>
+      <span class="nav-item">Completed</span>
+      <span class="nav-item">Projects</span>
+      <span class="nav-item">Calendar</span>
+    </div>
+    <div class="nav-right">
+      <input type="text" class="search-bar" placeholder="Search tasks..."/>
+      <span class="nav-icon bell" title="Notifications">🔔</span>
+      <span class="nav-profile" title="Account"><img src="images/profile.png" alt="Profile"></span>
+      <label class="theme-switch">
+        <input type="checkbox" id="theme-toggle">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </nav>
+  
+  <!-- Main Content -->
+  <main>
+    <section class="todo-header">
+      <h1>My To-Do List</h1>
+      <div class="task-counter"><span id="active-count">0</span> tasks remaining</div>
+      <button class="add-btn" id="add-task-btn">＋ Add Task</button>
+    </section>
+    <section id="todo-list"></section>
+  </main>
+  
+  <!-- Add/Edit Modal -->
+  <div class="modal" id="task-modal">
+    <form id="task-form">
+      <input type="text" id="task-title" placeholder="Task title" required>
+      <textarea id="task-desc" placeholder="Description"></textarea>
+      <label>
+        Due Date:
+        <input type="date" id="task-date">
+      </label>
+      <button type="submit" class="save-btn">Save</button>
+      <button type="button" class="close-btn">Cancel</button>
+    </form>
+  </div>
+  
+  <audio id="hover-sound" src="images/hover.mp3" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
